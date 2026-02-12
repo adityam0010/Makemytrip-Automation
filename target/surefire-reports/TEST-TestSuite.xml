@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="1162.104" tests="20" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="webdriver.chrome.driver" value="C:\Users\maury\.cache\selenium\chromedriver\win64\144.0.7559.133\chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\maury\eclipse-workspace\MakeMyTrip-Automation\target\test-classes;C:\Users\maury\eclipse-workspace\MakeMyTrip-Automation\target\classes;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-java\4.16.1\selenium-java-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-api\4.16.1\selenium-api-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.16.1\selenium-chrome-driver-4.16.1.jar;C:\Users\maury\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.16.1\selenium-chromium-driver-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-json\4.16.1\selenium-json-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.16.1\selenium-manager-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v118\4.16.1\selenium-devtools-v118-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v119\4.16.1\selenium-devtools-v119-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v120\4.16.1\selenium-devtools-v120-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.16.1\selenium-devtools-v85-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.16.1\selenium-edge-driver-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.16.1\selenium-firefox-driver-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-http\4.16.1\selenium-http-4.16.1.jar;C:\Users\maury\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.16.1\selenium-ie-driver-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.16.1\selenium-remote-driver-4.16.1.jar;C:\Users\maury\.m2\repository\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar;C:\Users\maury\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\maury\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\maury\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\maury\.m2\repository\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;C:\Users\maury\.m2\repository\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;C:\Users\maury\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-api\1.28.0\opentelemetry-api-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-context\1.28.0\opentelemetry-context-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.28.0\opentelemetry-exporter-logging-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.28.0\opentelemetry-sdk-metrics-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.28.0-alpha\opentelemetry-extension-incubator-1.28.0-alpha.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.28.0\opentelemetry-sdk-logs-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.28.0\opentelemetry-sdk-common-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.28.0\opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.28.0\opentelemetry-sdk-extension-autoconfigure-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.28.0-alpha\opentelemetry-api-events-1.28.0-alpha.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.28.0\opentelemetry-sdk-trace-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.28.0\opentelemetry-sdk-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-semconv\1.28.0-alpha\opentelemetry-semconv-1.28.0-alpha.jar;C:\Users\maury\.m2\repository\net\bytebuddy\byte-buddy\1.14.5\byte-buddy-1.14.5.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-os\4.16.1\selenium-os-4.16.1.jar;C:\Users\maury\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.16.1\selenium-safari-driver-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-support\4.16.1\selenium-support-4.16.1.jar;C:\Users\maury\.m2\repository\io\cucumber\cucumber-java\7.15.0\cucumber-java-7.15.0.jar;C:\Users\maury\.m2\repository\io\cucumber\cucumber-core\7.15.0\cucumber-core-7.15.0.jar;C:\Users\maury\.m2\repository\io\cucumber\cucumber-gherkin\7.15.0\cucumber-gherkin-7.15.0.jar;C:\Users\maury\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.15.0\cucumber-gherkin-messages-7.15.0.jar;C:\Users\maury\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\maury\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\maury\.m2\repository\io\cucumber\tag-expressions\6.0.0\tag-expressions-6.0.0.jar;C:\Users\maury\.m2\repository\io\cucumber\cucumber-expressions\17.0.1\cucumber-expressions-17.0.1.jar;C:\Users\maury\.m2\repository\io\cucumber\datatable\7.15.0\datatable-7.15.0.jar;C:\Users\maury\.m2\repository\io\cucumber\cucumber-plugin\7.15.0\cucumber-plugin-7.15.0.jar;C:\Users\maury\.m2\repository\io\cucumber\docstring\7.15.0\docstring-7.15.0.jar;C:\Users\maury\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\maury\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\maury\.m2\repository\io\cucumber\ci-environment\10.0.0\ci-environment-10.0.0.jar;C:\Users\maury\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\maury\.m2\repository\io\cucumber\cucumber-testng\7.15.0\cucumber-testng-7.15.0.jar;C:\Users\maury\.m2\repository\org\testng\testng\7.8.0\testng-7.8.0.jar;C:\Users\maury\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\maury\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\maury\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\maury\.m2\repository\io\github\bonigarcia\webdrivermanager\5.6.3\webdrivermanager-5.6.3.jar;C:\Users\maury\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\maury\.m2\repository\com\github\docker-java\docker-java\3.3.4\docker-java-3.3.4.jar;C:\Users\maury\.m2\repository\com\github\docker-java\docker-java-core\3.3.4\docker-java-core-3.3.4.jar;C:\Users\maury\.m2\repository\com\github\docker-java\docker-java-api\3.3.4\docker-java-api-3.3.4.jar;C:\Users\maury\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\maury\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\maury\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\maury\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\maury\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\maury\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\maury\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\maury\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.4\docker-java-transport-httpclient5-3.3.4.jar;C:\Users\maury\.m2\repository\com\github\docker-java\docker-java-transport\3.3.4\docker-java-transport-3.3.4.jar;C:\Users\maury\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\maury\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\maury\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\maury\.m2\repository\org\apache\commons\commons-compress\1.25.0\commons-compress-1.25.0.jar;C:\Users\maury\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\maury\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\maury\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\maury\.m2\repository\com\aventstack\extentreports\5.1.1\extentreports-5.1.1.jar;C:\Users\maury\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\maury\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\maury\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\maury\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\maury\.m2\repository\tech\grasshopper\extentreports-cucumber7-adapter\1.14.0\extentreports-cucumber7-adapter-1.14.0.jar;C:\Users\maury\.m2\repository\tech\grasshopper\extent-pdf-report\2.12.0\extent-pdf-report-2.12.0.jar;C:\Users\maury\.m2\repository\tech\grasshopper\cucumber-pdf-report\2.14.0\cucumber-pdf-report-2.14.0.jar;C:\Users\maury\.m2\repository\org\apache\pdfbox\pdfbox\2.0.26\pdfbox-2.0.26.jar;C:\Users\maury\.m2\repository\org\apache\pdfbox\fontbox\2.0.26\fontbox-2.0.26.jar;C:\Users\maury\.m2\repository\org\knowm\xchart\xchart\3.8.0\xchart-3.8.0.jar;C:\Users\maury\.m2\repository\de\erichseifert\vectorgraphics2d\VectorGraphics2D\0.13\VectorGraphics2D-0.13.jar;C:\Users\maury\.m2\repository\de\rototor\pdfbox\graphics2d\0.30\graphics2d-0.30.jar;C:\Users\maury\.m2\repository\com\madgag\animated-gif-lib\1.4\animated-gif-lib-1.4.jar;C:\Users\maury\.m2\repository\org\yaml\snakeyaml\2.0\snakeyaml-2.0.jar;C:\Users\maury\.m2\repository\tech\grasshopper\table-layout\1.5.1\table-layout-1.5.1.jar;C:\Users\maury\.m2\repository\tech\grasshopper\rest-assured-cucumber-pdf-report\1.5.0\rest-assured-cucumber-pdf-report-1.5.0.jar;C:\Users\maury\.m2\repository\org\jsoup\jsoup\1.15.3\jsoup-1.15.3.jar;C:\Users\maury\.m2\repository\com\aventstack\klov-reporter\5.1.0\klov-reporter-5.1.0.jar;C:\Users\maury\.m2\repository\org\mongodb\mongodb-driver\3.6.4\mongodb-driver-3.6.4.jar;C:\Users\maury\.m2\repository\org\mongodb\mongodb-driver-core\3.6.4\mongodb-driver-core-3.6.4.jar;C:\Users\maury\.m2\repository\org\mongodb\bson\3.6.4\bson-3.6.4.jar;C:\Users\maury\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\maury\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\maury\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\maury\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\maury\.m2\repository\tech\grasshopper\htmlextentreporter\1.1.0\htmlextentreporter-1.1.0.jar;C:\Users\maury\.m2\repository\tech\grasshopper\extent-excel-report\1.4.0\extent-excel-report-1.4.0.jar;C:\Users\maury\.m2\repository\org\apache\poi\poi-ooxml\5.2.3\poi-ooxml-5.2.3.jar;C:\Users\maury\.m2\repository\org\apache\poi\poi\5.2.3\poi-5.2.3.jar;C:\Users\maury\.m2\repository\commons-codec\commons-codec\1.15\commons-codec-1.15.jar;C:\Users\maury\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\maury\.m2\repository\com\zaxxer\SparseBitSet\1.2\SparseBitSet-1.2.jar;C:\Users\maury\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.3\poi-ooxml-lite-5.2.3.jar;C:\Users\maury\.m2\repository\org\apache\xmlbeans\xmlbeans\5.1.1\xmlbeans-5.1.1.jar;C:\Users\maury\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;C:\Users\maury\.m2\repository\com\github\virtuald\curvesapi\1.07\curvesapi-1.07.jar;C:\Users\maury\.m2\repository\org\apache\logging\log4j\log4j-api\2.18.0\log4j-api-2.18.0.jar;C:\Users\maury\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\maury\AppData\Local\Temp\surefire12970056547570312580\surefirebooter-20260212144259862_3.jar C:\Users\maury\AppData\Local\Temp\surefire12970056547570312580 2026-02-12T14-42-59_620-jvmRun1 surefire-20260212144259862_1tmp surefire_0-20260212144259862_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\maury\eclipse-workspace\MakeMyTrip-Automation\target\test-classes;C:\Users\maury\eclipse-workspace\MakeMyTrip-Automation\target\classes;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-java\4.16.1\selenium-java-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-api\4.16.1\selenium-api-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.16.1\selenium-chrome-driver-4.16.1.jar;C:\Users\maury\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.16.1\selenium-chromium-driver-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-json\4.16.1\selenium-json-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.16.1\selenium-manager-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v118\4.16.1\selenium-devtools-v118-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v119\4.16.1\selenium-devtools-v119-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v120\4.16.1\selenium-devtools-v120-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.16.1\selenium-devtools-v85-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.16.1\selenium-edge-driver-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.16.1\selenium-firefox-driver-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-http\4.16.1\selenium-http-4.16.1.jar;C:\Users\maury\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.16.1\selenium-ie-driver-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.16.1\selenium-remote-driver-4.16.1.jar;C:\Users\maury\.m2\repository\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar;C:\Users\maury\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\maury\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\maury\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\maury\.m2\repository\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;C:\Users\maury\.m2\repository\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;C:\Users\maury\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-api\1.28.0\opentelemetry-api-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-context\1.28.0\opentelemetry-context-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.28.0\opentelemetry-exporter-logging-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.28.0\opentelemetry-sdk-metrics-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.28.0-alpha\opentelemetry-extension-incubator-1.28.0-alpha.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.28.0\opentelemetry-sdk-logs-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.28.0\opentelemetry-sdk-common-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.28.0\opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.28.0\opentelemetry-sdk-extension-autoconfigure-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.28.0-alpha\opentelemetry-api-events-1.28.0-alpha.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.28.0\opentelemetry-sdk-trace-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.28.0\opentelemetry-sdk-1.28.0.jar;C:\Users\maury\.m2\repository\io\opentelemetry\opentelemetry-semconv\1.28.0-alpha\opentelemetry-semconv-1.28.0-alpha.jar;C:\Users\maury\.m2\repository\net\bytebuddy\byte-buddy\1.14.5\byte-buddy-1.14.5.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-os\4.16.1\selenium-os-4.16.1.jar;C:\Users\maury\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.16.1\selenium-safari-driver-4.16.1.jar;C:\Users\maury\.m2\repository\org\seleniumhq\selenium\selenium-support\4.16.1\selenium-support-4.16.1.jar;C:\Users\maury\.m2\repository\io\cucumber\cucumber-java\7.15.0\cucumber-java-7.15.0.jar;C:\Users\maury\.m2\repository\io\cucumber\cucumber-core\7.15.0\cucumber-core-7.15.0.jar;C:\Users\maury\.m2\repository\io\cucumber\cucumber-gherkin\7.15.0\cucumber-gherkin-7.15.0.jar;C:\Users\maury\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.15.0\cucumber-gherkin-messages-7.15.0.jar;C:\Users\maury\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\maury\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\maury\.m2\repository\io\cucumber\tag-expressions\6.0.0\tag-expressions-6.0.0.jar;C:\Users\maury\.m2\repository\io\cucumber\cucumber-expressions\17.0.1\cucumber-expressions-17.0.1.jar;C:\Users\maury\.m2\repository\io\cucumber\datatable\7.15.0\datatable-7.15.0.jar;C:\Users\maury\.m2\repository\io\cucumber\cucumber-plugin\7.15.0\cucumber-plugin-7.15.0.jar;C:\Users\maury\.m2\repository\io\cucumber\docstring\7.15.0\docstring-7.15.0.jar;C:\Users\maury\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\maury\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\maury\.m2\repository\io\cucumber\ci-environment\10.0.0\ci-environment-10.0.0.jar;C:\Users\maury\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\maury\.m2\repository\io\cucumber\cucumber-testng\7.15.0\cucumber-testng-7.15.0.jar;C:\Users\maury\.m2\repository\org\testng\testng\7.8.0\testng-7.8.0.jar;C:\Users\maury\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\maury\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\maury\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\maury\.m2\repository\io\github\bonigarcia\webdrivermanager\5.6.3\webdrivermanager-5.6.3.jar;C:\Users\maury\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\maury\.m2\repository\com\github\docker-java\docker-java\3.3.4\docker-java-3.3.4.jar;C:\Users\maury\.m2\repository\com\github\docker-java\docker-java-core\3.3.4\docker-java-core-3.3.4.jar;C:\Users\maury\.m2\repository\com\github\docker-java\docker-java-api\3.3.4\docker-java-api-3.3.4.jar;C:\Users\maury\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\maury\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\maury\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\maury\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\maury\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\maury\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\maury\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\maury\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.4\docker-java-transport-httpclient5-3.3.4.jar;C:\Users\maury\.m2\repository\com\github\docker-java\docker-java-transport\3.3.4\docker-java-transport-3.3.4.jar;C:\Users\maury\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\maury\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\maury\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\maury\.m2\repository\org\apache\commons\commons-compress\1.25.0\commons-compress-1.25.0.jar;C:\Users\maury\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\maury\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\maury\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\maury\.m2\repository\com\aventstack\extentreports\5.1.1\extentreports-5.1.1.jar;C:\Users\maury\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\maury\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\maury\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\maury\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\maury\.m2\repository\tech\grasshopper\extentreports-cucumber7-adapter\1.14.0\extentreports-cucumber7-adapter-1.14.0.jar;C:\Users\maury\.m2\repository\tech\grasshopper\extent-pdf-report\2.12.0\extent-pdf-report-2.12.0.jar;C:\Users\maury\.m2\repository\tech\grasshopper\cucumber-pdf-report\2.14.0\cucumber-pdf-report-2.14.0.jar;C:\Users\maury\.m2\repository\org\apache\pdfbox\pdfbox\2.0.26\pdfbox-2.0.26.jar;C:\Users\maury\.m2\repository\org\apache\pdfbox\fontbox\2.0.26\fontbox-2.0.26.jar;C:\Users\maury\.m2\repository\org\knowm\xchart\xchart\3.8.0\xchart-3.8.0.jar;C:\Users\maury\.m2\repository\de\erichseifert\vectorgraphics2d\VectorGraphics2D\0.13\VectorGraphics2D-0.13.jar;C:\Users\maury\.m2\repository\de\rototor\pdfbox\graphics2d\0.30\graphics2d-0.30.jar;C:\Users\maury\.m2\repository\com\madgag\animated-gif-lib\1.4\animated-gif-lib-1.4.jar;C:\Users\maury\.m2\repository\org\yaml\snakeyaml\2.0\snakeyaml-2.0.jar;C:\Users\maury\.m2\repository\tech\grasshopper\table-layout\1.5.1\table-layout-1.5.1.jar;C:\Users\maury\.m2\repository\tech\grasshopper\rest-assured-cucumber-pdf-report\1.5.0\rest-assured-cucumber-pdf-report-1.5.0.jar;C:\Users\maury\.m2\repository\org\jsoup\jsoup\1.15.3\jsoup-1.15.3.jar;C:\Users\maury\.m2\repository\com\aventstack\klov-reporter\5.1.0\klov-reporter-5.1.0.jar;C:\Users\maury\.m2\repository\org\mongodb\mongodb-driver\3.6.4\mongodb-driver-3.6.4.jar;C:\Users\maury\.m2\repository\org\mongodb\mongodb-driver-core\3.6.4\mongodb-driver-core-3.6.4.jar;C:\Users\maury\.m2\repository\org\mongodb\bson\3.6.4\bson-3.6.4.jar;C:\Users\maury\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\maury\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\maury\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\maury\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\maury\.m2\repository\tech\grasshopper\htmlextentreporter\1.1.0\htmlextentreporter-1.1.0.jar;C:\Users\maury\.m2\repository\tech\grasshopper\extent-excel-report\1.4.0\extent-excel-report-1.4.0.jar;C:\Users\maury\.m2\repository\org\apache\poi\poi-ooxml\5.2.3\poi-ooxml-5.2.3.jar;C:\Users\maury\.m2\repository\org\apache\poi\poi\5.2.3\poi-5.2.3.jar;C:\Users\maury\.m2\repository\commons-codec\commons-codec\1.15\commons-codec-1.15.jar;C:\Users\maury\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\maury\.m2\repository\com\zaxxer\SparseBitSet\1.2\SparseBitSet-1.2.jar;C:\Users\maury\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.3\poi-ooxml-lite-5.2.3.jar;C:\Users\maury\.m2\repository\org\apache\xmlbeans\xmlbeans\5.1.1\xmlbeans-5.1.1.jar;C:\Users\maury\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;C:\Users\maury\.m2\repository\com\github\virtuald\curvesapi\1.07\curvesapi-1.07.jar;C:\Users\maury\.m2\repository\org\apache\logging\log4j\log4j-api\2.18.0\log4j-api-2.18.0.jar;C:\Users\maury\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\maury"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\maury\eclipse-workspace\MakeMyTrip-Automation"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\maury\AppData\Local\Temp\surefire12970056547570312580\surefirebooter-20260212144259862_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.9+10-LTS"/>
+    <property name="user.name" value="maury"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.9+10"/>
+    <property name="localRepository" value="C:\Users\maury\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\maury\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.9"/>
+    <property name="user.dir" value="C:\Users\maury\eclipse-workspace\MakeMyTrip-Automation"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python313\Scripts\;C:\Python313\;A:\Program Files\python\Scripts\;A:\Program Files\python\;C:\app\maury\product\21c\dbhomeXE\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;A:\Program Files\Git\cmd;C:\Program Files\MySQL\MySQL Server 8.0\bin;A:\Downloads\apache-maven-3.9.12-bin\apache-maven-3.9.12\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Eclipse Adoptium\jdk-21.0.9.10-hotspot\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\maury\AppData\Local\Microsoft\WindowsApps;C:\Users\maury\AppData\Local\Programs\Microsoft VS Code\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.9+10-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Search flights with valid From and To locations&quot;, &quot;Flights Search Module&quot;](1)" classname="runners.TestRunner" time="79.468">
+    <system-out><![CDATA[
+@Flights @Smoke
+Scenario: Search flights with valid From and To locations        # src/test/resources/features/Flights.feature:10
+  Given I am on the MakeMyTrip application                       # stepdefinitions.CommonSteps.i_am_on_the_make_my_trip_application()
+  And I handle the login popup if it appears                     # stepdefinitions.CommonSteps.i_handle_the_login_popup_if_it_appears()
+  When I select the "Flights" menu option                        # stepdefinitions.FlightsSteps.i_select_the_menu_option(java.lang.String)
+  And I select "One Way" trip type                               # stepdefinitions.FlightsSteps.i_select_trip_type(java.lang.String)
+  And I enter "Delhi" as the Source location                     # stepdefinitions.FlightsSteps.i_enter_as_the_source_location(java.lang.String)
+  And I enter "Bengaluru" as the Destination location            # stepdefinitions.FlightsSteps.i_enter_as_the_destination_location(java.lang.String)
+  And I select a valid future travel date                        # stepdefinitions.FlightsSteps.i_select_a_valid_future_travel_date()
+  And I click on the Search button                               # stepdefinitions.FlightsSteps.i_click_on_the_search_button()
+  Then I should be navigated to the "Flight Search Results" page # stepdefinitions.CommonSteps.i_should_be_navigated_to_the_page(java.lang.String)
+  And I should see a list of available flights                   # stepdefinitions.FlightsSteps.i_should_see_a_list_of_available_flights()
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Feb 12, 2026 2:43:05 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:43:05 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Validate error when searching with same Source and Destination&quot;, &quot;Flights Search Module&quot;](2)" classname="runners.TestRunner" time="45.149">
+    <system-out><![CDATA[
+@Flights @Negative
+Scenario: Validate error when searching with same Source and Destination           # src/test/resources/features/Flights.feature:22
+  Given I am on the MakeMyTrip application                                         # stepdefinitions.CommonSteps.i_am_on_the_make_my_trip_application()
+  And I handle the login popup if it appears                                       # stepdefinitions.CommonSteps.i_handle_the_login_popup_if_it_appears()
+  When I select the "Flights" menu option                                          # stepdefinitions.FlightsSteps.i_select_the_menu_option(java.lang.String)
+  And I enter "Mumbai" as the Source location                                      # stepdefinitions.FlightsSteps.i_enter_as_the_source_location(java.lang.String)
+  And I enter "Mumbai" as the Destination location                                 # stepdefinitions.FlightsSteps.i_enter_as_the_destination_location(java.lang.String)
+  Then I should see an error message stating source and destination cannot be same # stepdefinitions.FlightsSteps.i_should_see_same_city_error()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:44:22 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:44:22 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Search flights without selecting travel date&quot;, &quot;Flights Search Module&quot;](3)" classname="runners.TestRunner" time="70.021">
+    <system-out><![CDATA[
+@Flights @Negative
+Scenario: Search flights without selecting travel date # src/test/resources/features/Flights.feature:30
+  Given I am on the MakeMyTrip application             # stepdefinitions.CommonSteps.i_am_on_the_make_my_trip_application()
+  And I handle the login popup if it appears           # stepdefinitions.CommonSteps.i_handle_the_login_popup_if_it_appears()
+  When I select the "Flights" menu option              # stepdefinitions.FlightsSteps.i_select_the_menu_option(java.lang.String)
+  And I enter "Delhi" as the Source location           # stepdefinitions.FlightsSteps.i_enter_as_the_source_location(java.lang.String)
+  And I enter "Pune" as the Destination location       # stepdefinitions.FlightsSteps.i_enter_as_the_destination_location(java.lang.String)
+  And I click on the Search button                     # stepdefinitions.FlightsSteps.i_click_on_the_search_button()
+WARN: MMT Auto-selected date. Negative test assumption skipped.
+  Then I should see a prompt to select a travel date   # stepdefinitions.FlightsSteps.i_should_see_date_prompt()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:45:07 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:45:07 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify MakeMyTrip home page loads and handles popup&quot;, &quot;Home Page and Navigation&quot;](4)" classname="runners.TestRunner" time="17.855">
+    <system-out><![CDATA[
+@HomePage @Smoke
+Scenario: Verify MakeMyTrip home page loads and handles popup             # src/test/resources/features/HomePage.feature:6
+  Given I launch the MakeMyTrip application                               # stepdefinitions.HomePageSteps.i_launch_the_application()
+  Then I should see the official logo                                     # stepdefinitions.HomePageSteps.i_should_see_the_official_logo()
+  And I should see the login popup handle itself automatically if present # stepdefinitions.HomePageSteps.i_should_see_login_popup_handled()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:46:18 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:46:18 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify presence of main travel options&quot;, &quot;Home Page and Navigation&quot;](5)" classname="runners.TestRunner" time="2.836">
+    <system-out><![CDATA[
+@HomePage @Functional
+Scenario: Verify presence of main travel options    # src/test/resources/features/HomePage.feature:13
+  Given I am on the MakeMyTrip home page            # stepdefinitions.HomePageSteps.i_am_on_the_home_page()
+  Then I should see the "Flights" navigation option # stepdefinitions.HomePageSteps.i_should_see_navigation_option(java.lang.String)
+  And I should see the "Hotels" navigation option   # stepdefinitions.HomePageSteps.i_should_see_navigation_option(java.lang.String)
+  And I should see the "Trains" navigation option   # stepdefinitions.HomePageSteps.i_should_see_navigation_option(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:46:35 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:46:35 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify search input fields are present&quot;, &quot;Home Page and Navigation&quot;](6)" classname="runners.TestRunner" time="2.5">
+    <system-out><![CDATA[
+@HomePage @Functional
+Scenario: Verify search input fields are present    # src/test/resources/features/HomePage.feature:21
+  Given I am on the "Flights" tab                   # stepdefinitions.HomePageSteps.i_am_on_the_tab(java.lang.String)
+  Then I should see the "From" location input field # stepdefinitions.HomePageSteps.i_should_see_location_input(java.lang.String)
+  And I should see the "To" location input field    # stepdefinitions.HomePageSteps.i_should_see_location_input(java.lang.String)
+  And I should see the "Departure" date picker      # stepdefinitions.HomePageSteps.i_should_see_date_picker(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:46:38 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:46:38 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify navigation between different modules&quot;, &quot;Home Page and Navigation&quot;](7)" classname="runners.TestRunner" time="2.71">
+    <system-out><![CDATA[
+@Navigation @Regression
+Scenario Outline: Verify navigation between different modules # src/test/resources/features/HomePage.feature:38
+  Given I am on the MakeMyTrip home page                      # stepdefinitions.HomePageSteps.i_am_on_the_home_page()
+  When I click on the "Flights" icon                          # stepdefinitions.HomePageSteps.i_click_on_the_module_icon(java.lang.String)
+  Then I should be navigated to the "Flights" specific page   # stepdefinitions.HomePageSteps.i_should_be_navigated_to_specific_page(java.lang.String)
+  And the URL should contain "flights"                        # stepdefinitions.HomePageSteps.the_url_should_contain(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:46:41 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:46:41 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify navigation between different modules&quot;, &quot;Home Page and Navigation&quot;](8)" classname="runners.TestRunner" time="2.685">
+    <system-out><![CDATA[
+@Navigation @Regression
+Scenario Outline: Verify navigation between different modules # src/test/resources/features/HomePage.feature:39
+  Given I am on the MakeMyTrip home page                      # stepdefinitions.HomePageSteps.i_am_on_the_home_page()
+  When I click on the "Hotels" icon                           # stepdefinitions.HomePageSteps.i_click_on_the_module_icon(java.lang.String)
+  Then I should be navigated to the "Hotels" specific page    # stepdefinitions.HomePageSteps.i_should_be_navigated_to_specific_page(java.lang.String)
+  And the URL should contain "hotels"                         # stepdefinitions.HomePageSteps.the_url_should_contain(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:46:43 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:46:43 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify navigation between different modules&quot;, &quot;Home Page and Navigation&quot;](9)" classname="runners.TestRunner" time="2.953">
+    <system-out><![CDATA[
+@Navigation @Regression
+Scenario Outline: Verify navigation between different modules # src/test/resources/features/HomePage.feature:40
+  Given I am on the MakeMyTrip home page                      # stepdefinitions.HomePageSteps.i_am_on_the_home_page()
+  When I click on the "Trains" icon                           # stepdefinitions.HomePageSteps.i_click_on_the_module_icon(java.lang.String)
+  Then I should be navigated to the "Trains" specific page    # stepdefinitions.HomePageSteps.i_should_be_navigated_to_specific_page(java.lang.String)
+  And the URL should contain "rail"                           # stepdefinitions.HomePageSteps.the_url_should_contain(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:46:46 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:46:46 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Navigate to Hotels search page&quot;, &quot;Hotels Search Module&quot;](10)" classname="runners.TestRunner" time="19.483">
+    <system-out><![CDATA[
+@Hotels @Smoke
+Scenario: Navigate to Hotels search page                          # src/test/resources/features/Hotels.feature:10
+  Given I am on the MakeMyTrip application                        # stepdefinitions.CommonSteps.i_am_on_the_make_my_trip_application()
+  And I handle the login popup if it appears                      # stepdefinitions.CommonSteps.i_handle_the_login_popup_if_it_appears()
+  When I click on the "Hotels" icon in the navigation menu        # stepdefinitions.TrainsSteps.i_click_on_navigation_icon(java.lang.String)
+  Then I should see the Hotels search interface                   # stepdefinitions.HotelsSteps.i_should_see_hotels_interface()
+  And I should see fields for "City", "Check-in", and "Check-out" # stepdefinitions.HotelsSteps.i_should_see_fields(java.lang.String,java.lang.String,java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:46:49 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:46:49 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Search hotels with valid city and dates&quot;, &quot;Hotels Search Module&quot;](11)" classname="runners.TestRunner" time="110.581">
+    <system-out><![CDATA[
+@Hotels @Functional
+Scenario: Search hotels with valid city and dates               # src/test/resources/features/Hotels.feature:17
+  Given I am on the MakeMyTrip application                      # stepdefinitions.CommonSteps.i_am_on_the_make_my_trip_application()
+  And I handle the login popup if it appears                    # stepdefinitions.CommonSteps.i_handle_the_login_popup_if_it_appears()
+  Given I am on the "Hotels" search page                        # stepdefinitions.TrainsSteps.i_am_on_the_search_page(java.lang.String)
+  When I select "Goa" as the city or location                   # stepdefinitions.HotelsSteps.i_select_city(java.lang.String)
+  And I select valid Check-in and Check-out dates               # stepdefinitions.HotelsSteps.i_select_checkin_checkout()
+  And I select guests configuration as "2 Adults"               # stepdefinitions.HotelsSteps.i_select_guests(java.lang.String)
+  And I click on the Search button                              # stepdefinitions.FlightsSteps.i_click_on_the_search_button()
+  Then I should be navigated to the "Hotel Search Results" page # stepdefinitions.CommonSteps.i_should_be_navigated_to_the_page(java.lang.String)
+  And I should see a list of available hotels                   # stepdefinitions.HotelsSteps.i_should_see_list_of_available_hotels()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:47:08 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:47:08 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Search hotels without selecting dates&quot;, &quot;Hotels Search Module&quot;](12)" classname="runners.TestRunner" time="49.317">
+    <system-out><![CDATA[
+@Hotels @Negative
+Scenario: Search hotels without selecting dates                 # src/test/resources/features/Hotels.feature:28
+  Given I am on the MakeMyTrip application                      # stepdefinitions.CommonSteps.i_am_on_the_make_my_trip_application()
+  And I handle the login popup if it appears                    # stepdefinitions.CommonSteps.i_handle_the_login_popup_if_it_appears()
+  Given I am on the "Hotels" search page                        # stepdefinitions.TrainsSteps.i_am_on_the_search_page(java.lang.String)
+  When I select "Mumbai" as the city or location                # stepdefinitions.HotelsSteps.i_select_city(java.lang.String)
+  And I clear the Check-in date field                           # stepdefinitions.HotelsSteps.i_clear_checkin_date()
+  And I click on the Search button                              # stepdefinitions.FlightsSteps.i_click_on_the_search_button()
+WARN: MakeMyTrip Auto-selected dates and navigated. Negative test assumption bypassed.
+  Then I should see a validation message to select travel dates # stepdefinitions.HotelsSteps.i_should_see_date_validation_message()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:48:59 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:48:59 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Apply price filter and verify results&quot;, &quot;Search Results Processing and Details&quot;](13)" classname="runners.TestRunner" time="101.8">
+    <system-out><![CDATA[
+@Filters @Functional
+Scenario: Apply price filter and verify results                   # src/test/resources/features/SearchResults.feature:10
+  Given I have performed a valid search for "Flights"             # stepdefinitions.SearchResultsSteps.i_have_performed_valid_search(java.lang.String)
+  And I am on the Search Results page                             # stepdefinitions.SearchResultsSteps.i_am_on_search_results_page()
+Selected price filter: Under ₹ 5000
+  When I select a price range filter "Under ₹ 5000"               # stepdefinitions.SearchResultsSteps.i_select_price_filter(java.lang.String)
+  Then I should see only flight results with price less than 5000 # stepdefinitions.SearchResultsSteps.i_verify_price_filter(int)
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:49:48 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:49:48 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Apply rating filter and verify results&quot;, &quot;Search Results Processing and Details&quot;](14)" classname="runners.TestRunner" time="102.402">
+    <system-out><![CDATA[
+@Filters @Functional
+Scenario: Apply rating filter and verify results              # src/test/resources/features/SearchResults.feature:16
+  Given I have performed a valid search for "Flights"         # stepdefinitions.SearchResultsSteps.i_have_performed_valid_search(java.lang.String)
+  And I am on the Search Results page                         # stepdefinitions.SearchResultsSteps.i_am_on_search_results_page()
+Selected rating filter: 4 Star & above
+  When I select a user rating filter "4 Star & above"         # stepdefinitions.SearchResultsSteps.i_select_rating_filter(java.lang.String)
+  Then I should see only results with a rating of 4 or higher # stepdefinitions.SearchResultsSteps.i_verify_rating_filter(int)
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:51:30 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:51:30 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Sort search results by price&quot;, &quot;Search Results Processing and Details&quot;](15)" classname="runners.TestRunner" time="145.514">
+    <system-out><![CDATA[
+@Sorting @Functional
+Scenario: Sort search results by price                             # src/test/resources/features/SearchResults.feature:22
+  Given I have performed a valid search for "Flights"              # stepdefinitions.SearchResultsSteps.i_have_performed_valid_search(java.lang.String)
+  And I am on the Search Results page                              # stepdefinitions.SearchResultsSteps.i_am_on_search_results_page()
+Could not click Sort By Price: no such element: Unable to locate element: {"method":"xpath","selector":"(//*[contains(@class,'sort')]//*[contains(text(),'Price')])[1]"}
+  (Session info: chrome=144.0.7559.133)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0fee4772607a1fe93470e32851928495, findElement {using=xpath, value=(//*[contains(@class,'sort')]//*[contains(text(),'Price')])[1]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\maury\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56526}, goog:processID: 17100, networkConnectionEnabled: false, pageLoadStrategy: eager, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56526/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0fee4772607a1fe93470e32851928495
+  When I click on the "Price" sort option                          # stepdefinitions.SearchResultsSteps.i_click_sort_option(java.lang.String)
+Selected sort order: Low to High
+  And I select "Low to High"                                       # stepdefinitions.SearchResultsSteps.i_select_sort_order(java.lang.String)
+  Then I should see the results sorted by price in ascending order # stepdefinitions.SearchResultsSteps.i_verify_sort_order()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:53:13 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:53:13 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Clear applied filters and verify results reset&quot;, &quot;Search Results Processing and Details&quot;](16)" classname="runners.TestRunner" time="145.298">
+    <system-out><![CDATA[
+@Filters @Regression
+Scenario: Clear applied filters and verify results reset    # src/test/resources/features/SearchResults.feature:29
+  Given I have performed a valid search for "Flights"       # stepdefinitions.SearchResultsSteps.i_have_performed_valid_search(java.lang.String)
+  And I am on the Search Results page                       # stepdefinitions.SearchResultsSteps.i_am_on_search_results_page()
+Non-Stop filter not found via Locator
+  Given I have applied a "Non-Stop" filter                  # stepdefinitions.SearchResultsSteps.i_have_applied_a_filter(java.lang.String)
+  When I click on the "Clear Filters" button                # stepdefinitions.SearchResultsSteps.i_click_on_the_button(java.lang.String)
+  Then I should see all flight results without restrictions # stepdefinitions.SearchResultsSteps.i_verify_filters_cleared()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:55:38 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:55:38 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Select a result and verify details&quot;, &quot;Search Results Processing and Details&quot;](17)" classname="runners.TestRunner" time="103.404">
+    <system-out><![CDATA[
+@Details @Regression
+Scenario: Select a result and verify details                 # src/test/resources/features/SearchResults.feature:36
+  Given I have performed a valid search for "Flights"        # stepdefinitions.SearchResultsSteps.i_have_performed_valid_search(java.lang.String)
+  And I am on the Search Results page                        # stepdefinitions.SearchResultsSteps.i_am_on_search_results_page()
+Clicked first result
+  When I click on the first available result                 # stepdefinitions.SearchResultsSteps.i_click_first_result()
+  And I switch to the new window or tab                      # stepdefinitions.SearchResultsSteps.i_switch_to_new_window()
+  Then I should see the "Details" page                       # stepdefinitions.SearchResultsSteps.i_should_see_details_page(java.lang.String)
+  And I should see the "Fare Details" or total price section # stepdefinitions.SearchResultsSteps.i_should_see_fare_details(java.lang.String)
+  And I should see the "Book Now" button                     # stepdefinitions.SearchResultsSteps.i_should_see_button(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:58:03 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:58:03 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Navigate to Trains search page&quot;, &quot;Trains Search Module&quot;](18)" classname="runners.TestRunner" time="19.14">
+    <system-out><![CDATA[
+@Trains @Smoke
+Scenario: Navigate to Trains search page                       # src/test/resources/features/Trains.feature:10
+  Given I am on the MakeMyTrip application                     # stepdefinitions.CommonSteps.i_am_on_the_make_my_trip_application()
+  And I handle the login popup if it appears                   # stepdefinitions.CommonSteps.i_handle_the_login_popup_if_it_appears()
+  When I click on the "Trains" icon in the navigation menu     # stepdefinitions.TrainsSteps.i_click_on_navigation_icon(java.lang.String)
+  Then I should see the Trains search interface                # stepdefinitions.TrainsSteps.i_should_see_trains_interface()
+  And I should see options for "From", "To", and "Travel Date" # stepdefinitions.TrainsSteps.i_should_see_options(java.lang.String,java.lang.String,java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 2:59:47 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 2:59:47 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Search trains with valid From and To stations&quot;, &quot;Trains Search Module&quot;](19)" classname="runners.TestRunner" time="71.772">
+    <system-out><![CDATA[
+@Trains @Functional
+Scenario: Search trains with valid From and To stations         # src/test/resources/features/Trains.feature:17
+  Given I am on the MakeMyTrip application                      # stepdefinitions.CommonSteps.i_am_on_the_make_my_trip_application()
+  And I handle the login popup if it appears                    # stepdefinitions.CommonSteps.i_handle_the_login_popup_if_it_appears()
+  Given I am on the "Trains" search page                        # stepdefinitions.TrainsSteps.i_am_on_the_search_page(java.lang.String)
+  When I enter "New Delhi" as the From station                  # stepdefinitions.TrainsSteps.i_enter_from_station(java.lang.String)
+  And I enter "Kanpur" as the To station                        # stepdefinitions.TrainsSteps.i_enter_to_station(java.lang.String)
+  And I select a valid travel date                              # stepdefinitions.TrainsSteps.i_select_valid_travel_date()
+  And I click on the Search button                              # stepdefinitions.FlightsSteps.i_click_on_the_search_button()
+  Then I should be navigated to the "Train Search Results" page # stepdefinitions.CommonSteps.i_should_be_navigated_to_the_page(java.lang.String)
+  And I should see a list of available trains                   # stepdefinitions.TrainsSteps.i_should_see_list_of_available_trains()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 3:00:06 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 3:00:06 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Search trains without selecting travel date&quot;, &quot;Trains Search Module&quot;](20)" classname="runners.TestRunner" time="63.99">
+    <system-out><![CDATA[
+@Trains @Negative
+Scenario: Search trains without selecting travel date                    # src/test/resources/features/Trains.feature:28
+  Given I am on the MakeMyTrip application                               # stepdefinitions.CommonSteps.i_am_on_the_make_my_trip_application()
+  And I handle the login popup if it appears                             # stepdefinitions.CommonSteps.i_handle_the_login_popup_if_it_appears()
+  Given I am on the "Trains" search page                                 # stepdefinitions.TrainsSteps.i_am_on_the_search_page(java.lang.String)
+  When I enter "New Delhi" as the From station                           # stepdefinitions.TrainsSteps.i_enter_from_station(java.lang.String)
+  And I enter "Kanpur" as the To station                                 # stepdefinitions.TrainsSteps.i_enter_to_station(java.lang.String)
+  And I click on the Search button                                       # stepdefinitions.FlightsSteps.i_click_on_the_search_button()
+  Then I should remain on the search page or see a date selection prompt # stepdefinitions.TrainsSteps.i_should_remain_on_the_search_page_or_see_a_date_selection_prompt()
+]]></system-out>
+    <system-err><![CDATA[Feb 12, 2026 3:01:18 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 144
+Feb 12, 2026 3:01:18 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 144.0.7559.133. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.16.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>

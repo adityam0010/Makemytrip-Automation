@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="20" passed="20" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-12T14:43:01 IST" name="MakeMyTrip Capstone Suite" finished-at="2026-02-12T15:02:22 IST" duration-ms="1161083">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-02-12T14:43:01 IST" name="Chrome Test" finished-at="2026-02-12T15:02:22 IST" duration-ms="1161083">
+      <class name="runners.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:43:01 IST" name="setUpClass" finished-at="2026-02-12T14:43:02 IST" duration-ms="1189" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@6ff29830]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:43:02 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:44:21 IST" duration-ms="79469" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search flights with valid From and To locations"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Flights Search Module"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:44:21 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:45:07 IST" duration-ms="45150" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate error when searching with same Source and Destination"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Flights Search Module"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:45:07 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:46:17 IST" duration-ms="70020" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search flights without selecting travel date"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Flights Search Module"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:46:17 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:46:34 IST" duration-ms="17856" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify MakeMyTrip home page loads and handles popup"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Home Page and Navigation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:46:34 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:46:37 IST" duration-ms="2837" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify presence of main travel options"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Home Page and Navigation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:46:37 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:46:40 IST" duration-ms="2502" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify search input fields are present"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Home Page and Navigation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:46:40 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:46:43 IST" duration-ms="2711" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify navigation between different modules"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Home Page and Navigation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:46:43 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:46:45 IST" duration-ms="2684" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify navigation between different modules"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Home Page and Navigation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:46:45 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:46:48 IST" duration-ms="2953" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify navigation between different modules"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Home Page and Navigation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:46:48 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:47:08 IST" duration-ms="19484" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Navigate to Hotels search page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotels Search Module"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:47:08 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:48:58 IST" duration-ms="110580" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search hotels with valid city and dates"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotels Search Module"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:48:58 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:49:48 IST" duration-ms="49317" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search hotels without selecting dates"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotels Search Module"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:49:48 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:51:29 IST" duration-ms="101801" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Apply price filter and verify results"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Search Results Processing and Details"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:51:29 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:53:12 IST" duration-ms="102402" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Apply rating filter and verify results"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Search Results Processing and Details"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:53:12 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:55:37 IST" duration-ms="145514" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Sort search results by price"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Search Results Processing and Details"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:55:37 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:58:03 IST" duration-ms="145298" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Clear applied filters and verify results reset"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Search Results Processing and Details"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:58:03 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T14:59:46 IST" duration-ms="103405" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Select a result and verify details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Search Results Processing and Details"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T14:59:46 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T15:00:05 IST" duration-ms="19140" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Navigate to Trains search page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Trains Search Module"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T15:00:05 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T15:01:17 IST" duration-ms="71772" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search trains with valid From and To stations"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Trains Search Module"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T15:01:17 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-02-12T15:02:21 IST" duration-ms="63989" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search trains without selecting travel date"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Trains Search Module"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runners.TestRunner@3c19aaa5]" started-at="2026-02-12T15:02:21 IST" name="tearDownClass" finished-at="2026-02-12T15:02:22 IST" duration-ms="892" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runners.TestRunner -->
+    </test> <!-- Chrome Test -->
+  </suite> <!-- MakeMyTrip Capstone Suite -->
+</testng-results>

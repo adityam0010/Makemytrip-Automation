@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <theme>DARK</theme>
+
+    <documentTitle>MakeMyTrip Capstone Automation</documentTitle>
+
+    <reportName>Regression Test Suite</reportName>
+    
+    <timeStampFormat>MMM dd, yyyy HH:mm:ss</timeStampFormat>
+</configuration>

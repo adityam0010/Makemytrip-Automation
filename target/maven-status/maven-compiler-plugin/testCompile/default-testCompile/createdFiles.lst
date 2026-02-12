@@ -1,0 +1,8 @@
+stepdefinitions\TrainsSteps.class
+runners\TestRunner.class
+stepdefinitions\SearchResultsSteps.class
+stepdefinitions\FlightsSteps.class
+stepdefinitions\HotelsSteps.class
+stepdefinitions\CommonSteps.class
+stepdefinitions\HomePageSteps.class
+hooks\Hooks.class
